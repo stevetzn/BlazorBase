@@ -1,0 +1,31 @@
+@page "/customer-form"
+@inherits BaseFormComponent
+
+<LoadingSpinner Show="IsBusy" />
+
+<h3>新增客戶</h3>
+
+@if (!string.IsNullOrEmpty(ErrorMessage))
+{
+    <div class="alert alert-danger">@ErrorMessage</div>
+}
+
+<EditForm Model="customer" OnValidSubmit="SaveCustomerAsync">
+    <InputText @bind-Value="customer.Name" placeholder="客戶名稱" class="form-control" />
+    <InputText @bind-Value="customer.City" placeholder="城市" class="form-control" />
+    <button class="btn btn-primary" disabled="@IsBusy">儲存</button>
+</EditForm>
+
+@code {
+    private Customer customer = new();
+
+    private async Task SaveCustomerAsync()
+    {
+        await ExecuteSafeAsync(async () =>
+        {
+            DbContext.Customers.Add(customer);
+            await DbContext.SaveChangesAsync();
+            customer = new(); // 清空表單
+        });
+    }
+}

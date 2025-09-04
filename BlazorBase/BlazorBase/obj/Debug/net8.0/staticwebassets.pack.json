@@ -1,0 +1,41 @@
+{
+  "Files": [
+    {
+      "Id": "/Users/steve/BlazorBase/BlazorBase/obj/Debug/net8.0/scopedcss/projectbundle/BlazorBase.bundle.scp.css",
+      "PackagePath": "staticwebassets/BlazorBase.bundle.scp.css"
+    },
+    {
+      "Id": "/Users/steve/BlazorBase/BlazorBase/wwwroot/app.css",
+      "PackagePath": "staticwebassets/app.css"
+    },
+    {
+      "Id": "/Users/steve/BlazorBase/BlazorBase/wwwroot/bootstrap/bootstrap.min.css",
+      "PackagePath": "staticwebassets/bootstrap/bootstrap.min.css"
+    },
+    {
+      "Id": "/Users/steve/BlazorBase/BlazorBase/wwwroot/bootstrap/bootstrap.min.css.map",
+      "PackagePath": "staticwebassets/bootstrap/bootstrap.min.css.map"
+    },
+    {
+      "Id": "/Users/steve/BlazorBase/BlazorBase/wwwroot/favicon.png",
+      "PackagePath": "staticwebassets/favicon.png"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.BlazorBase.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.build.BlazorBase.props",
+      "PackagePath": "build\\BlazorBase.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.BlazorBase.props",
+      "PackagePath": "buildMultiTargeting\\BlazorBase.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.BlazorBase.props",
+      "PackagePath": "buildTransitive\\BlazorBase.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
